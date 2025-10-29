@@ -1,0 +1,141 @@
+
+
+body {
+  background: linear-gradient(135deg, #f8cdda, #1d2b64);
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+  border-radius: 18px !important;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+h2 {
+  letter-spacing: 1px;
+}
+
+.input-group input {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 16px;
+  background-color: rgba(255, 255, 255, 0.6);
+  transition: all 0.3s ease-in-out;
+}
+
+.input-group input:focus {
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 0 8px rgba(255, 193, 7, 0.6);
+}
+
+.btn-warning {
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-warning:hover {
+  background-color: #ffc107cc;
+  transform: scale(1.05);
+}
+
+.list-group-item {
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  background-color: rgba(255, 255, 255, 0.4);
+  transition: all 0.3s ease-in-out;
+}
+
+.list-group-item:hover {
+  background-color: rgba(255, 255, 255, 0.65);
+  transform: translateY(-3px);
+}
+
+.list-group-item span {
+  font-size: 1.05rem;
+}
+
+.btn-outline-primary,
+.btn-outline-danger,
+.btn-outline-secondary,
+.btn-success {
+  border-radius: 10px;
+  font-size: 0.85rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-outline-primary:hover {
+  background-color: #007bff;
+  color: white;
+  transform: scale(1.05);
+}
+
+.btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: white;
+  transform: scale(1.05);
+}
+
+.btn-success:hover {
+  background-color: #28a745d5;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.text-muted {
+  opacity: 0.8;
+}
+
+
+.deleted-section {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  margin-top: 20px;
+  padding-top: 10px;
+}
+
+.deleted-section h5 {
+  font-weight: 600;
+  color: #e63946;
+}
+
+.list-group-item.deleted-item {
+  background-color: rgba(255, 0, 0, 0.1);
+  color: #b02a37;
+}
+
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.list-group-item {
+  animation: slideUp 0.4s ease;
+}
